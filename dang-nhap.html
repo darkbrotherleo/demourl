@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <meta name="description" content="UrlShortM giúp bạn rút gọn đường dẫn dài thành link ngắn gọn, dễ chia sẻ và biết rõ có bao nhiêu người đã bấm vào.">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preload" href="assets/fonts/lexend-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/lexend-latin.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body>
+<header class="site-header">
+    <div class="container nav">
+        <a class="brand" href="landing.html">
+            <span class="brand-mark" aria-hidden="true"></span>
+            UrlShortM
+        </a>
+        <nav class="nav-links" aria-label="Điều hướng chính">
+            <a href="#tinh-nang">Tính năng</a>
+            <a href="#cach-hoat-dong">Cách hoạt động</a>
+            <a href="#cau-hoi">Câu hỏi</a>
+        </nav>
+                <div class="nav-auth">
+                            <a class="btn btn-ghost btn-sm" href="dang-nhap.html">Đăng nhập</a>
+                <a class="btn btn-primary btn-sm" href="dang-ky.html">Đăng ký</a>
+                    </div>
+    </div>
+</header>
+<main class="site-main">
+<section class="auth">
+    <div class="auth-blob" aria-hidden="true"></div>
+    <div class="container auth-grid">
+        <div class="auth-pitch">
+            <span class="pill pill-light">Chào bạn quay lại</span>
+            <h1 class="auth-pitch-title">Link của bạn<br>đang chờ ở đây.</h1>
+            <p class="auth-pitch-sub">
+                Đăng nhập để xem các link đã rút gọn, theo dõi lượt mở
+                và tiếp tục đúng nơi bạn dừng lại.
+            </p>
+            <ul class="auth-list">
+                <li><span aria-hidden="true">&#10003;</span> Quản lý link gọn gàng trong một tài khoản</li>
+                <li><span aria-hidden="true">&#10003;</span> Số liệu lượt mở luôn cập nhật</li>
+                <li><span aria-hidden="true">&#10003;</span> An toàn — mật khẩu được mã hoá an toàn</li>
+            </ul>
+        </div>
+
+        <div class="auth-card">
+            <h2 class="auth-title">Đăng nhập</h2>
+            <p class="auth-sub">Nhập email và mật khẩu của bạn.</p>
+
+            
+            <form id="login-form" method="post" action="dang-nhap.html" novalidate>
+                <input type="hidden" name="csrf_token" value="49da9161ec0d434c6d1ff38d461226ead4a609169aa76c11934113126aa50415">                <div class="form-field">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="ban@vidu.com" value="">
+                </div>
+                <div class="form-field">
+                    <label for="password">Mật khẩu</label>
+                    <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="Mật khẩu của bạn">
+                </div>
+                <button id="login-btn" type="submit" class="btn btn-primary btn-block btn-lg">Đăng nhập</button>
+            </form>
+
+            <p class="auth-switch">Chưa có tài khoản? <a href="dang-ky.html">Đăng ký ngay</a></p>
+        </div>
+    </div>
+</section>
+</main>
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-top">
+            <div>
+                <span class="brand">
+                    <span class="brand-mark" aria-hidden="true"></span>
+                    UrlShortM
+                </span>
+                <p class="footer-note">Rút gọn link dễ dàng, biết rõ ai đã bấm vào — nhẹ nhàng, miễn phí.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Khám phá</h4>
+                <ul>
+                    <li><a href="#tinh-nang">Tính năng</a></li>
+                    <li><a href="#cach-hoat-dong">Cách hoạt động</a></li>
+                    <li><a href="#cau-hoi">Câu hỏi thường gặp</a></li>
+                    <li><a href="tro-giup.html">Trợ giúp</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Dịch vụ</h4>
+                <ul>
+                    <li><a href="#cong-cu">Rút gọn link</a></li>
+                    <li><a href="#theo-doi">Theo dõi lượt mở</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bar">
+            <span>&copy; 2026 UrlShortM — Dịch vụ rút gọn &amp; theo dõi link</span>
+        </div>
+    </div>
+</footer>
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
