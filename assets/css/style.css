@@ -1352,6 +1352,16 @@ html.js .reveal.is-visible { opacity: 1; transform: translateY(0); }
     overflow: hidden;
 }
 
+.dash-panel-danger { border-color: rgba(194, 73, 73, 0.35); }
+
+.dash-settings-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.dash-settings-actions { padding: 0.2rem 1.4rem 1.4rem; }
+
 .dash-panel-head {
     display: flex;
     align-items: center;

@@ -23,7 +23,7 @@
         <div class="dash-bar-right">
             <span class="dash-bar-user" title="Nguyễn Văn Demo">N</span>
             <form class="dash-logout" method="post" action="#">
-                <input type="hidden" name="csrf_token" value="b1f01249186d7591dbd6087df60018c6431d0f040a7c83b02042083dca1e5f40">                <button type="submit">Thoát</button>
+                <input type="hidden" name="csrf_token" value="c7874dceff8aaa39c137fe8c2c275c00840795641873deb49d2b7531288025c2">                <button type="submit">Thoát</button>
             </form>
         </div>
     </header>
@@ -62,7 +62,7 @@
         <div class="dash-side-foot">
             <a class="dash-side-link" href="landing.html">&#8592; Về trang chủ</a>
             <form class="dash-logout" method="post" action="#">
-                <input type="hidden" name="csrf_token" value="b1f01249186d7591dbd6087df60018c6431d0f040a7c83b02042083dca1e5f40">                <button type="submit">Thoát</button>
+                <input type="hidden" name="csrf_token" value="c7874dceff8aaa39c137fe8c2c275c00840795641873deb49d2b7531288025c2">                <button type="submit">Thoát</button>
             </form>
         </div>
     </aside>
@@ -87,24 +87,67 @@
         <div class="dash-content">
 
             
-                <section class="dash-panel">
-                    <div class="dash-panel-head"><h2>Cài đặt tài khoản</h2></div>
-                    <form method="post" action="#" class="dash-settings">
-                        <input type="hidden" name="csrf_token" value="b1f01249186d7591dbd6087df60018c6431d0f040a7c83b02042083dca1e5f40">                        <div class="dash-settings-row">
-                            <label for="display_name">Tên hiển thị</label>
-                            <input id="display_name" name="display_name" type="text" maxlength="100" value="Nguyễn Văn Demo">
+                <form method="post" action="#" class="dash-settings-form">
+                    <input type="hidden" name="csrf_token" value="c7874dceff8aaa39c137fe8c2c275c00840795641873deb49d2b7531288025c2">
+                    <section class="dash-panel">
+                        <div class="dash-panel-head"><h2>Cài đặt tài khoản</h2></div>
+                        <div class="dash-settings">
+                            <div class="dash-settings-row">
+                                <label for="display_name">Tên hiển thị</label>
+                                <input id="display_name" name="display_name" type="text" maxlength="100" value="Nguyễn Văn Demo">
+                            </div>
+                            <div class="dash-settings-row dash-settings-muted">
+                                <span>Email</span>
+                                <span>preview@vidu.vn</span>
+                            </div>
+                            <div class="dash-settings-row">
+                                <label for="phone">Số điện thoại</label>
+                                <input id="phone" name="phone" type="tel" maxlength="20" value="0901234567" placeholder="0901234567">
+                            </div>
+                            <div class="dash-settings-row">
+                                <label for="address">Địa chỉ</label>
+                                <input id="address" name="address" type="text" maxlength="255" value="12 Lê Lợi, Phường Bến Nghé" placeholder="Số nhà, đường, phường/xã, quận/huyện">
+                            </div>
+                            <div class="dash-settings-row">
+                                <label for="city">Tỉnh / Thành phố</label>
+                                <input id="city" name="city" type="text" maxlength="100" value="Hồ Chí Minh" placeholder="Hồ Chí Minh">
+                            </div>
                         </div>
-                        <div class="dash-settings-row dash-settings-muted">
-                            <span>Email</span>
-                            <span>preview@vidu.vn</span>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
-                    </form>
-                </section>
+                    </section>
 
-                <aside class="dash-note">
-                    Đổi mật khẩu, thông báo và quản lý gói sẽ có trong bản cập nhật tới.
-                </aside>
+                    <section class="dash-panel">
+                        <div class="dash-panel-head"><h2>Thông tin xuất hoá đơn</h2></div>
+                        <p class="lform-hint" style="padding: 0.4rem 1.4rem 0.2rem;">
+                            Điền khi bạn cần xuất hoá đơn cho giao dịch nâng cấp. Mã số thuế có thể là
+                            mã số thuế cá nhân hoặc mã số thuế doanh nghiệp (10-14 chữ số).
+                        </p>
+                        <div class="dash-settings">
+                            <div class="dash-settings-row">
+                                <label for="tax_type">Loại khách hàng</label>
+                                <select id="tax_type" name="tax_type">
+                                    <option value="" >Chưa chọn</option>
+                                    <option value="individual" >Cá nhân</option>
+                                    <option value="business" selected>Doanh nghiệp</option>
+                                </select>
+                            </div>
+                            <div class="dash-settings-row">
+                                <label for="invoice_name">Tên trên hoá đơn</label>
+                                <input id="invoice_name" name="invoice_name" type="text" maxlength="190" value="Công ty TNHH Demo Marketing" placeholder="Họ tên / tên người mua">
+                            </div>
+                            <div class="dash-settings-row">
+                                <label for="company_name">Tên công ty / đơn vị</label>
+                                <input id="company_name" name="company_name" type="text" maxlength="190" value="Công ty TNHH Demo Marketing" placeholder="Công ty TNHH ...">
+                            </div>
+                            <div class="dash-settings-row">
+                                <label for="tax_id">Mã số thuế</label>
+                                <input id="tax_id" name="tax_id" type="text" maxlength="30" value="0312345678" placeholder="1234567890" autocomplete="off">
+                            </div>
+                        </div>
+                        <div class="dash-settings-actions">
+                            <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
+                        </div>
+                    </section>
+                </form>
 
             
         </div>

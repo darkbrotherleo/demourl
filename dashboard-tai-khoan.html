@@ -23,7 +23,7 @@
         <div class="dash-bar-right">
             <span class="dash-bar-user" title="Nguyễn Văn Demo">N</span>
             <form class="dash-logout" method="post" action="#">
-                <input type="hidden" name="csrf_token" value="0f5468c4556f05fa7ad0398754b5c60a3724633dca0a4ebfbf0b1836824d5a0e">                <button type="submit">Thoát</button>
+                <input type="hidden" name="csrf_token" value="96b4a7f7650a347f6dc4387ca036f6fffe6eaf8b128f430634c915034f8978e0">                <button type="submit">Thoát</button>
             </form>
         </div>
     </header>
@@ -62,7 +62,7 @@
         <div class="dash-side-foot">
             <a class="dash-side-link" href="landing.html">&#8592; Về trang chủ</a>
             <form class="dash-logout" method="post" action="#">
-                <input type="hidden" name="csrf_token" value="0f5468c4556f05fa7ad0398754b5c60a3724633dca0a4ebfbf0b1836824d5a0e">                <button type="submit">Thoát</button>
+                <input type="hidden" name="csrf_token" value="96b4a7f7650a347f6dc4387ca036f6fffe6eaf8b128f430634c915034f8978e0">                <button type="submit">Thoát</button>
             </form>
         </div>
     </aside>
@@ -92,15 +92,50 @@
                     <dl class="dash-profile">
                         <div><dt>Tên hiển thị</dt><dd>Nguyễn Văn Demo</dd></div>
                         <div><dt>Email</dt><dd>preview@vidu.vn</dd></div>
+                        <div><dt>Số điện thoại</dt><dd>0901234567</dd></div>
+                        <div><dt>Địa chỉ</dt><dd>12 Lê Lợi, Phường Bến Nghé, Hồ Chí Minh</dd></div>
+                        <div><dt>Loại khách hàng</dt><dd>Doanh nghiệp</dd></div>
+                        <div><dt>Mã số thuế</dt><dd>0312345678</dd></div>
+                        <div><dt>Tên trên hoá đơn</dt><dd>Công ty TNHH Demo Marketing</dd></div>
                         <div><dt>Ngày tham gia</dt><dd>27/08/2026</dd></div>
                         <div><dt>Trạng thái</dt><dd><span class="dash-status"><span class="pulse-dot" aria-hidden="true"></span> Hoạt động</span></dd></div>
                         <div><dt>Gói dịch vụ</dt><dd>Miễn phí</dd></div>
                     </dl>
                 </section>
 
-                <aside class="dash-note">
-                    Đổi mật khẩu, thông báo và quản lý gói sẽ có trong bản cập nhật tới.
-                </aside>
+                <section class="dash-panel">
+                    <div class="dash-panel-head"><h2>Đổi mật khẩu</h2></div>
+                    <form method="post" action="#" class="dash-settings">
+                        <input type="hidden" name="csrf_token" value="96b4a7f7650a347f6dc4387ca036f6fffe6eaf8b128f430634c915034f8978e0">                        <div class="dash-settings-row">
+                            <label for="pw-current">Mật khẩu hiện tại</label>
+                            <input id="pw-current" name="current_password" type="password" autocomplete="current-password" required>
+                        </div>
+                        <div class="dash-settings-row">
+                            <label for="pw-new">Mật khẩu mới</label>
+                            <input id="pw-new" name="new_password" type="password" minlength="8" autocomplete="new-password" required>
+                        </div>
+                        <div class="dash-settings-row">
+                            <label for="pw-new-confirm">Nhập lại mật khẩu mới</label>
+                            <input id="pw-new-confirm" name="new_password_confirm" type="password" minlength="8" autocomplete="new-password" required>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Đổi mật khẩu</button>
+                    </form>
+                </section>
+
+                <section class="dash-panel dash-panel-danger">
+                    <div class="dash-panel-head"><h2>Vô hiệu hoá tài khoản</h2></div>
+                    <form method="post" action="#" class="dash-settings">
+                        <input type="hidden" name="csrf_token" value="96b4a7f7650a347f6dc4387ca036f6fffe6eaf8b128f430634c915034f8978e0">                        <p class="lform-hint" style="padding: 0 0 0.8rem;">
+                            Tài khoản sẽ bị ẩn (không đăng nhập được) nhưng dữ liệu vẫn được giữ lại — không xoá.
+                            Nhập mật khẩu hiện tại rồi bấm xác nhận.
+                        </p>
+                        <div class="dash-settings-row">
+                            <label for="pw-deactivate">Mật khẩu hiện tại</label>
+                            <input id="pw-deactivate" name="current_password" type="password" autocomplete="current-password" required>
+                        </div>
+                        <button type="submit" class="btn btn-danger" onclick="return confirm('Bạn chắc chắn muốn vô hiệu hoá tài khoản? Dữ liệu sẽ được giữ lại nhưng bạn không thể đăng nhập lại.')">Vô hiệu hoá tài khoản</button>
+                    </form>
+                </section>
 
             
         </div>
