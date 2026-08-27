@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Bảng điều khiển — UrlShortM</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="dash-body">
+<div class="dash">
+
+    <header class="dash-bar">
+        <div class="dash-bar-left">
+            <button id="menu-btn" class="dash-menu-btn" aria-label="Mở menu" aria-expanded="false" aria-controls="dash-menu">
+                <span class="dash-menu-icon" aria-hidden="true"></span>
+            </button>
+            <a class="dash-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span> UrlShortM
+            </a>
+        </div>
+        <div class="dash-bar-right">
+            <span class="dash-bar-user" title="Nguyễn Văn Demo">N</span>
+            <form class="dash-logout" method="post" action="#">
+                <input type="hidden" name="csrf_token" value="021622ad7625fd7a472674e98e98eaed48c317ed928c282294abe2c67add9461">                <button type="submit">Thoát</button>
+            </form>
+        </div>
+    </header>
+
+    <div class="dash-overlay" id="dash-overlay" hidden></div>
+
+    <aside class="dash-menu" id="dash-menu" aria-label="Menu bảng điều khiển">
+        <div class="dash-menu-head">
+            <a class="dash-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span> UrlShortM
+            </a>
+            <button id="menu-close" class="dash-menu-close" aria-label="Đóng menu">&#10005;</button>
+        </div>
+
+        <div class="dash-user">
+            <span class="dash-user-avatar" aria-hidden="true">N</span>
+            <div class="dash-user-meta">
+                <strong>Nguyễn Văn Demo</strong>
+                <small>preview@vidu.vn</small>
+            </div>
+        </div>
+
+        <nav class="dash-nav" aria-label="Menu bảng điều khiển">
+            <a class="dash-nav-item is-active" href="dashboard-tong-quan.html" aria-current="page"><span class="dash-nav-num">01</span>Tổng quan</a>
+            <div class="dash-nav-group">
+                <span class="dash-nav-group-label"><span class="dash-nav-num">02</span>Quản lý link</span>
+                <a class="dash-nav-sub" href="dashboard-links.html"><span class="dash-nav-bullet" aria-hidden="true"></span>All Link<span class="dash-badge">8</span></a>                <a class="dash-nav-sub" href="dashboard-folder.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Folder<span class="dash-badge">4</span></a>            </div>
+
+            <a class="dash-nav-item" href="dashboard-baocao.html"><span class="dash-nav-num">03</span>Báo cáo</a>
+            <a class="dash-nav-item" href="dashboard-tai-khoan.html"><span class="dash-nav-num">04</span>Tài khoản</a>
+            <div class="dash-nav-group">
+                <span class="dash-nav-group-label"><span class="dash-nav-num">05</span>Cài đặt</span>
+                <a class="dash-nav-sub" href="dashboard-cai-dat.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Cài đặt tài khoản</a>                <a class="dash-nav-sub" href="dashboard-pixels.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Thiết lập Pixels</a>                <a class="dash-nav-sub" href="dashboard-domains.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Custom domain</a>                <a class="dash-nav-sub" href="dashboard-utms.html"><span class="dash-nav-bullet" aria-hidden="true"></span>UTMs tracking</a>                <a class="dash-nav-sub" href="dashboard-demographics.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Nhân khẩu học (Meta)</a>            </div>
+        </nav>
+
+        <div class="dash-side-foot">
+            <a class="dash-side-link" href="index.html">&#8592; Về trang chủ</a>
+            <form class="dash-logout" method="post" action="#">
+                <input type="hidden" name="csrf_token" value="021622ad7625fd7a472674e98e98eaed48c317ed928c282294abe2c67add9461">                <button type="submit">Thoát</button>
+            </form>
+        </div>
+    </aside>
+
+    <main class="dash-main">
+        <header class="dash-top">
+            <div>
+                <p class="dash-crumb">// Tổng quan</p>
+                <h1 class="dash-title">Tổng quan</h1>
+            </div>
+            <div class="dash-tape" aria-hidden="true">
+                <span>8 link</span>
+                <span>///</span>
+                <span>148 lượt mở</span>
+                <span>///</span>
+                <span class="dash-tape-live"><span class="pulse-dot" aria-hidden="true"></span> đang chạy</span>
+            </div>
+        </header>
+
+        
+        
+        <div class="dash-content">
+
+            
+                <div class="dash-grid">
+                    <article class="gauge">
+                        <span class="gauge-label">Link đã tạo</span>
+                        <strong class="gauge-num">8</strong>
+                        <span class="gauge-note">tổng của riêng bạn</span>
+                    </article>
+                    <article class="gauge gauge-accent">
+                        <span class="gauge-label">Tổng lượt mở</span>
+                        <strong class="gauge-num">148</strong>
+                        <span class="gauge-note">mỗi lượt mở được ghi lại</span>
+                    </article>
+                    <article class="gauge">
+                        <span class="gauge-label">Gói hiện tại</span>
+                        <strong class="gauge-num gauge-plan">Miễn phí</strong>
+                        <span class="gauge-note">nâng cấp sắp ra mắt</span>
+                    </article>
+                </div>
+
+                <section class="dash-panel">
+                    <div class="dash-panel-head">
+                        <h2>Link gần đây</h2>
+                        <a href="dashboard-links.html">Xem tất cả &#8594;</a>
+                    </div>
+                    <div class="dash-table-wrap">
+                        <table class="dash-table">
+                            <thead>
+                                <tr><th>Link ngắn</th><th>Đích đến</th><th class="num">Lượt mở</th><th>Tạo lúc</th><th></th></tr>
+                            </thead>
+                            <tbody><tr><td class="dash-short" title="#dD2fK6"><a class="dash-slug" href="#" target="_blank" rel="noopener">#dD2fK6</a></td><td class="dash-target" title="https://example.com/custom-domain">https://example.com/custom-domain</td><td class="dash-clicks num">18</td><td class="dash-date">07/08/2026</td><td class="dash-actions"><button type="button" class="btn btn-soft btn-sm js-copy" data-copy="#dD2fK6">Sao chép</button><a class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener">Mở</a></td></tr><tr><td class="dash-short" title="#mX7vB9"><a class="dash-slug" href="#" target="_blank" rel="noopener">#mX7vB9</a></td><td class="dash-target" title="https://example.com/bao-gia">https://example.com/bao-gia</td><td class="dash-clicks num">18</td><td class="dash-date">07/08/2026</td><td class="dash-actions"><button type="button" class="btn btn-soft btn-sm js-copy" data-copy="#mX7vB9">Sao chép</button><a class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener">Mở</a></td></tr><tr><td class="dash-short" title="#k6QpT2"><a class="dash-slug" href="#" target="_blank" rel="noopener">#k6QpT2</a></td><td class="dash-target" title="marketing@vidu.vn">marketing@vidu.vn</td><td class="dash-clicks num">18</td><td class="dash-date">07/08/2026</td><td class="dash-actions"><button type="button" class="btn btn-soft btn-sm js-copy" data-copy="#k6QpT2">Sao chép</button><a class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener">Mở</a></td></tr><tr><td class="dash-short" title="#zR4hJd"><a class="dash-slug" href="#" target="_blank" rel="noopener">#zR4hJd</a></td><td class="dash-target" title="https://example.com/nhan-qua-88">https://example.com/nhan-qua-88</td><td class="dash-clicks num">18</td><td class="dash-date">07/08/2026</td><td class="dash-actions"><button type="button" class="btn btn-soft btn-sm js-copy" data-copy="#zR4hJd">Sao chép</button><a class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener">Mở</a></td></tr><tr><td class="dash-short" title="#wC2pN5"><a class="dash-slug" href="#" target="_blank" rel="noopener">#wC2pN5</a></td><td class="dash-target" title="https://wa.me/84912345678">https://wa.me/84912345678</td><td class="dash-clicks num">19</td><td class="dash-date">07/08/2026</td><td class="dash-actions"><button type="button" class="btn btn-soft btn-sm js-copy" data-copy="#wC2pN5">Sao chép</button><a class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener">Mở</a></td></tr></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <aside class="dash-note">
+                    Sắp có: biểu đồ lượt mở theo ngày, cảnh báo khi link bị lỗi, và mục rút gọn theo gói dịch vụ.
+                </aside>
+
+            
+        </div>
+    </main>
+</div>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/vendor/qrcode.js" defer></script>
+<script src="assets/js/qr.js" defer></script>
+</body>
+</html>

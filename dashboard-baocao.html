@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Bảng điều khiển — UrlShortM</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="dash-body">
+<div class="dash">
+
+    <header class="dash-bar">
+        <div class="dash-bar-left">
+            <button id="menu-btn" class="dash-menu-btn" aria-label="Mở menu" aria-expanded="false" aria-controls="dash-menu">
+                <span class="dash-menu-icon" aria-hidden="true"></span>
+            </button>
+            <a class="dash-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span> UrlShortM
+            </a>
+        </div>
+        <div class="dash-bar-right">
+            <span class="dash-bar-user" title="Nguyễn Văn Demo">N</span>
+            <form class="dash-logout" method="post" action="#">
+                <input type="hidden" name="csrf_token" value="093daf5342fb9df7f2edba20449926a3503d4ee875112f6595c7cb5d08e1c500">                <button type="submit">Thoát</button>
+            </form>
+        </div>
+    </header>
+
+    <div class="dash-overlay" id="dash-overlay" hidden></div>
+
+    <aside class="dash-menu" id="dash-menu" aria-label="Menu bảng điều khiển">
+        <div class="dash-menu-head">
+            <a class="dash-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span> UrlShortM
+            </a>
+            <button id="menu-close" class="dash-menu-close" aria-label="Đóng menu">&#10005;</button>
+        </div>
+
+        <div class="dash-user">
+            <span class="dash-user-avatar" aria-hidden="true">N</span>
+            <div class="dash-user-meta">
+                <strong>Nguyễn Văn Demo</strong>
+                <small>preview@vidu.vn</small>
+            </div>
+        </div>
+
+        <nav class="dash-nav" aria-label="Menu bảng điều khiển">
+            <a class="dash-nav-item" href="dashboard-tong-quan.html"><span class="dash-nav-num">01</span>Tổng quan</a>
+            <div class="dash-nav-group">
+                <span class="dash-nav-group-label"><span class="dash-nav-num">02</span>Quản lý link</span>
+                <a class="dash-nav-sub" href="dashboard-links.html"><span class="dash-nav-bullet" aria-hidden="true"></span>All Link<span class="dash-badge">8</span></a>                <a class="dash-nav-sub" href="dashboard-folder.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Folder<span class="dash-badge">4</span></a>            </div>
+
+            <a class="dash-nav-item is-active" href="dashboard-baocao.html" aria-current="page"><span class="dash-nav-num">03</span>Báo cáo</a>
+            <a class="dash-nav-item" href="dashboard-tai-khoan.html"><span class="dash-nav-num">04</span>Tài khoản</a>
+            <div class="dash-nav-group">
+                <span class="dash-nav-group-label"><span class="dash-nav-num">05</span>Cài đặt</span>
+                <a class="dash-nav-sub" href="dashboard-cai-dat.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Cài đặt tài khoản</a>                <a class="dash-nav-sub" href="dashboard-pixels.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Thiết lập Pixels</a>                <a class="dash-nav-sub" href="dashboard-domains.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Custom domain</a>                <a class="dash-nav-sub" href="dashboard-utms.html"><span class="dash-nav-bullet" aria-hidden="true"></span>UTMs tracking</a>                <a class="dash-nav-sub" href="dashboard-demographics.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Nhân khẩu học (Meta)</a>            </div>
+        </nav>
+
+        <div class="dash-side-foot">
+            <a class="dash-side-link" href="index.html">&#8592; Về trang chủ</a>
+            <form class="dash-logout" method="post" action="#">
+                <input type="hidden" name="csrf_token" value="093daf5342fb9df7f2edba20449926a3503d4ee875112f6595c7cb5d08e1c500">                <button type="submit">Thoát</button>
+            </form>
+        </div>
+    </aside>
+
+    <main class="dash-main">
+        <header class="dash-top">
+            <div>
+                <p class="dash-crumb">// Báo cáo</p>
+                <h1 class="dash-title">Báo cáo</h1>
+            </div>
+            <div class="dash-tape" aria-hidden="true">
+                <span>8 link</span>
+                <span>///</span>
+                <span>148 lượt mở</span>
+                <span>///</span>
+                <span class="dash-tape-live"><span class="pulse-dot" aria-hidden="true"></span> đang chạy</span>
+            </div>
+        </header>
+
+        
+        
+        <div class="dash-content">
+
+            
+                
+                <form method="get" action="#" class="report-filter">
+                    <input type="hidden" name="tab" value="baocao">
+                    <div class="report-filter-row">
+                        <label for="rep-link">Link</label>
+                        <select id="rep-link" name="link_id">
+                            <option value="">Tất cả link</option>
+                                                            <option value="8" >
+                                    Link custom domain — dD2fK6                                </option>
+                                                            <option value="7" >
+                                    Báo giá bí mật (có mật khẩu) — mX7vB9                                </option>
+                                                            <option value="6" >
+                                    Email khuyến mãi cuối tuần — k6QpT2                                </option>
+                                                            <option value="5" >
+                                    Đăng ký nhận quà 8.8 — zR4hJd                                </option>
+                                                            <option value="4" >
+                                    Tư vấn qua WhatsApp — wC2pN5                                </option>
+                                                            <option value="3" >
+                                    Google Ads — Keyword nóng — gA3mN1                                </option>
+                                                            <option value="2" >
+                                    TikTok Sale 9.9 — tT9zK4                                </option>
+                                                            <option value="1" >
+                                    Bán hàng FB — Chiến dịch tháng 8 — fB8xk2                                </option>
+                                                    </select>
+                    </div>
+                    <div class="report-filter-row">
+                        <label for="rep-from">Từ ngày</label>
+                        <input id="rep-from" name="from" type="date" value="">
+                    </div>
+                    <div class="report-filter-row">
+                        <label for="rep-to">Đến ngày</label>
+                        <input id="rep-to" name="to" type="date" value="">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-sm">Xem báo cáo</button>
+                    <a class="btn btn-soft btn-sm" href="#">Tải CSV</a>
+                </form>
+
+                                    <div class="dash-grid report-summary">
+                        <article class="gauge">
+                            <span class="gauge-label">Tổng lượt mở</span>
+                            <strong class="gauge-num">148</strong>
+                        </article>
+                        <article class="gauge gauge-accent">
+                            <span class="gauge-label">TB lượt mở / ngày</span>
+                            <strong class="gauge-num">10.6</strong>
+                        </article>
+                        <article class="gauge">
+                            <span class="gauge-label">Link có lượt mở</span>
+                            <strong class="gauge-num">8</strong>
+                        </article>
+                    </div>
+
+                    <div class="report-charts">
+                        <section class="dash-panel report-chart report-chart-wide">
+                            <div class="dash-panel-head"><h2>Lượt mở theo ngày</h2></div>
+                            <div class="report-canvas"><canvas id="chart-day" height="220"></canvas></div>
+                        </section>
+
+                        <section class="dash-panel report-chart">
+                            <div class="dash-panel-head"><h2>Thiết bị</h2></div>
+                            <div class="report-canvas"><canvas id="chart-device"></canvas></div>
+                        </section>
+
+                        <section class="dash-panel report-chart">
+                            <div class="dash-panel-head"><h2>Trình duyệt</h2></div>
+                            <div class="report-canvas"><canvas id="chart-browser"></canvas></div>
+                        </section>
+
+                        <section class="dash-panel report-chart">
+                            <div class="dash-panel-head"><h2>Hệ điều hành</h2></div>
+                            <div class="report-canvas"><canvas id="chart-os"></canvas></div>
+                        </section>
+
+                        <section class="dash-panel report-chart">
+                            <div class="dash-panel-head"><h2>Quốc gia</h2></div>
+                            <div class="report-canvas"><canvas id="chart-country"></canvas></div>
+                        </section>
+
+                        <section class="dash-panel report-chart report-chart-wide">
+                            <div class="dash-panel-head"><h2>Nguồn vào (Referrer)</h2></div>
+                            <div class="report-canvas"><canvas id="chart-referrer"></canvas></div>
+                        </section>
+
+                        <section class="dash-panel report-chart report-chart-wide">
+                            <div class="dash-panel-head"><h2>Top link</h2></div>
+                            <div class="report-canvas"><canvas id="chart-top" height="200"></canvas></div>
+                        </section>
+                    </div>
+
+                    <section class="dash-panel">
+                        <div class="dash-panel-head"><h2>Chi tiết lượt mở</h2></div>
+                        <div class="dash-table-wrap">
+                            <table class="dash-table">
+                                <thead>
+                                    <tr><th>Thời gian</th><th>Link</th><th>Quốc gia</th><th>Thiết bị</th><th>Trình duyệt</th><th>Hệ điều hành</th><th>IP</th><th>Nguồn vào</th></tr>
+                                </thead>
+                                <tbody>
+                                                                                                                        <tr>
+                                                <td class="dash-date">2026-08-27 06:14:26</td>
+                                                <td class="dash-pixels" title="zR4hJd">Đăng ký nhận quà 8.8</td>
+                                                <td class="dash-pixels">Trung Quốc</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">27.86.143.230</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-27 02:38:52</td>
+                                                <td class="dash-pixels" title="zR4hJd">Đăng ký nhận quà 8.8</td>
+                                                <td class="dash-pixels">Hàn Quốc</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">macOS</td>
+                                                <td class="dash-pixels">121.134.33.230</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-27 02:07:49</td>
+                                                <td class="dash-pixels" title="tT9zK4">TikTok Sale 9.9</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">113.160.161.134</td>
+                                                <td class="dash-pixels" title="https://www.instagram.com/">https://www.instagram.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-26 19:29:14</td>
+                                                <td class="dash-pixels" title="wC2pN5">Tư vấn qua WhatsApp</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Edge</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">113.164.132.114</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-26 19:04:19</td>
+                                                <td class="dash-pixels" title="fB8xk2">Bán hàng FB — Chiến dịch tháng 8</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">113.168.59.71</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-26 12:06:32</td>
+                                                <td class="dash-pixels" title="mX7vB9">Báo giá bí mật (có mật khẩu)</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">113.188.114.227</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-26 10:23:27</td>
+                                                <td class="dash-pixels" title="dD2fK6">Link custom domain</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">macOS</td>
+                                                <td class="dash-pixels">113.164.44.36</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-26 07:16:07</td>
+                                                <td class="dash-pixels" title="mX7vB9">Báo giá bí mật (có mật khẩu)</td>
+                                                <td class="dash-pixels">Thái Lan</td>
+                                                <td class="dash-pixels">tablet</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">203.113.124.72</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-26 05:24:32</td>
+                                                <td class="dash-pixels" title="tT9zK4">TikTok Sale 9.9</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Edge</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">113.167.34.62</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-26 05:14:23</td>
+                                                <td class="dash-pixels" title="k6QpT2">Email khuyến mãi cuối tuần</td>
+                                                <td class="dash-pixels">Thái Lan</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">203.113.74.70</td>
+                                                <td class="dash-pixels" title="https://www.google.com/">https://www.google.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-26 04:13:50</td>
+                                                <td class="dash-pixels" title="wC2pN5">Tư vấn qua WhatsApp</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">113.189.113.116</td>
+                                                <td class="dash-pixels" title="https://www.instagram.com/">https://www.instagram.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 23:13:48</td>
+                                                <td class="dash-pixels" title="tT9zK4">TikTok Sale 9.9</td>
+                                                <td class="dash-pixels">Hàn Quốc</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">macOS</td>
+                                                <td class="dash-pixels">121.134.63.6</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 22:08:34</td>
+                                                <td class="dash-pixels" title="gA3mN1">Google Ads — Keyword nóng</td>
+                                                <td class="dash-pixels">Trung Quốc</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Firefox</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">27.132.216.39</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 21:31:00</td>
+                                                <td class="dash-pixels" title="dD2fK6">Link custom domain</td>
+                                                <td class="dash-pixels">—</td>
+                                                <td class="dash-pixels">tablet</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">10.179.135.3</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 20:38:22</td>
+                                                <td class="dash-pixels" title="gA3mN1">Google Ads — Keyword nóng</td>
+                                                <td class="dash-pixels">Trung Quốc</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Firefox</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">27.246.70.167</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 19:00:57</td>
+                                                <td class="dash-pixels" title="zR4hJd">Đăng ký nhận quà 8.8</td>
+                                                <td class="dash-pixels">Hàn Quốc</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">121.134.127.32</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 18:46:03</td>
+                                                <td class="dash-pixels" title="dD2fK6">Link custom domain</td>
+                                                <td class="dash-pixels">—</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">10.136.140.49</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 17:58:15</td>
+                                                <td class="dash-pixels" title="mX7vB9">Báo giá bí mật (có mật khẩu)</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">tablet</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">113.185.28.172</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 16:58:26</td>
+                                                <td class="dash-pixels" title="dD2fK6">Link custom domain</td>
+                                                <td class="dash-pixels">Hàn Quốc</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Samsung</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">121.134.131.115</td>
+                                                <td class="dash-pixels" title="https://www.instagram.com/">https://www.instagram.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 14:04:27</td>
+                                                <td class="dash-pixels" title="k6QpT2">Email khuyến mãi cuối tuần</td>
+                                                <td class="dash-pixels">Mỹ</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Samsung</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">157.240.220.43</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 13:47:48</td>
+                                                <td class="dash-pixels" title="k6QpT2">Email khuyến mãi cuối tuần</td>
+                                                <td class="dash-pixels">Trung Quốc</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Edge</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">27.137.155.122</td>
+                                                <td class="dash-pixels" title="https://www.google.com/">https://www.google.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 12:35:06</td>
+                                                <td class="dash-pixels" title="wC2pN5">Tư vấn qua WhatsApp</td>
+                                                <td class="dash-pixels">Mỹ</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Samsung</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">157.240.64.68</td>
+                                                <td class="dash-pixels" title="https://www.google.com/">https://www.google.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 10:13:07</td>
+                                                <td class="dash-pixels" title="gA3mN1">Google Ads — Keyword nóng</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">113.166.181.66</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 09:33:47</td>
+                                                <td class="dash-pixels" title="fB8xk2">Bán hàng FB — Chiến dịch tháng 8</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">macOS</td>
+                                                <td class="dash-pixels">113.177.218.198</td>
+                                                <td class="dash-pixels" title="https://www.tiktok.com/">https://www.tiktok.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 07:25:43</td>
+                                                <td class="dash-pixels" title="fB8xk2">Bán hàng FB — Chiến dịch tháng 8</td>
+                                                <td class="dash-pixels">Thái Lan</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">203.113.69.31</td>
+                                                <td class="dash-pixels" title="https://m.youtube.com/">https://m.youtube.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 06:11:04</td>
+                                                <td class="dash-pixels" title="dD2fK6">Link custom domain</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">113.188.192.60</td>
+                                                <td class="dash-pixels" title="https://m.youtube.com/">https://m.youtube.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 05:52:03</td>
+                                                <td class="dash-pixels" title="fB8xk2">Bán hàng FB — Chiến dịch tháng 8</td>
+                                                <td class="dash-pixels">Trung Quốc</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">27.184.58.94</td>
+                                                <td class="dash-pixels" title="https://m.youtube.com/">https://m.youtube.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 05:37:19</td>
+                                                <td class="dash-pixels" title="zR4hJd">Đăng ký nhận quà 8.8</td>
+                                                <td class="dash-pixels">—</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Firefox</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">10.153.41.4</td>
+                                                <td class="dash-pixels" title="https://www.google.com/">https://www.google.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 05:22:32</td>
+                                                <td class="dash-pixels" title="wC2pN5">Tư vấn qua WhatsApp</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">tablet</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">113.177.205.200</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-25 01:41:56</td>
+                                                <td class="dash-pixels" title="fB8xk2">Bán hàng FB — Chiến dịch tháng 8</td>
+                                                <td class="dash-pixels">Ukraine</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">46.16.59.219</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 23:21:42</td>
+                                                <td class="dash-pixels" title="dD2fK6">Link custom domain</td>
+                                                <td class="dash-pixels">Mỹ</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">157.240.59.128</td>
+                                                <td class="dash-pixels" title="https://www.google.com/">https://www.google.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 22:02:18</td>
+                                                <td class="dash-pixels" title="gA3mN1">Google Ads — Keyword nóng</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Firefox</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">113.169.84.220</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 21:21:56</td>
+                                                <td class="dash-pixels" title="k6QpT2">Email khuyến mãi cuối tuần</td>
+                                                <td class="dash-pixels">Mỹ</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">157.240.235.41</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 18:14:22</td>
+                                                <td class="dash-pixels" title="zR4hJd">Đăng ký nhận quà 8.8</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Edge</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">113.184.195.75</td>
+                                                <td class="dash-pixels" title="https://www.instagram.com/">https://www.instagram.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 15:48:15</td>
+                                                <td class="dash-pixels" title="wC2pN5">Tư vấn qua WhatsApp</td>
+                                                <td class="dash-pixels">Thái Lan</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">macOS</td>
+                                                <td class="dash-pixels">203.113.45.228</td>
+                                                <td class="dash-pixels" title="https://www.instagram.com/">https://www.instagram.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 15:29:34</td>
+                                                <td class="dash-pixels" title="mX7vB9">Báo giá bí mật (có mật khẩu)</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">113.173.223.1</td>
+                                                <td class="dash-pixels" title="https://www.tiktok.com/">https://www.tiktok.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 13:41:53</td>
+                                                <td class="dash-pixels" title="mX7vB9">Báo giá bí mật (có mật khẩu)</td>
+                                                <td class="dash-pixels">Hàn Quốc</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">121.134.169.69</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 11:56:49</td>
+                                                <td class="dash-pixels" title="gA3mN1">Google Ads — Keyword nóng</td>
+                                                <td class="dash-pixels">Hàn Quốc</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">macOS</td>
+                                                <td class="dash-pixels">121.134.198.126</td>
+                                                <td class="dash-pixels" title="https://www.google.com/">https://www.google.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 05:16:10</td>
+                                                <td class="dash-pixels" title="gA3mN1">Google Ads — Keyword nóng</td>
+                                                <td class="dash-pixels">Trung Quốc</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">27.35.88.77</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-24 02:50:00</td>
+                                                <td class="dash-pixels" title="gA3mN1">Google Ads — Keyword nóng</td>
+                                                <td class="dash-pixels">Indonesia</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">103.106.112.23</td>
+                                                <td class="dash-pixels" title="https://m.youtube.com/">https://m.youtube.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-23 20:49:36</td>
+                                                <td class="dash-pixels" title="gA3mN1">Google Ads — Keyword nóng</td>
+                                                <td class="dash-pixels">Thái Lan</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Samsung</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">203.113.123.56</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-23 19:11:55</td>
+                                                <td class="dash-pixels" title="zR4hJd">Đăng ký nhận quà 8.8</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Firefox</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">113.176.1.2</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-23 17:53:17</td>
+                                                <td class="dash-pixels" title="zR4hJd">Đăng ký nhận quà 8.8</td>
+                                                <td class="dash-pixels">Nhật Bản</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">126.245.22.239</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-23 08:37:19</td>
+                                                <td class="dash-pixels" title="tT9zK4">TikTok Sale 9.9</td>
+                                                <td class="dash-pixels">Ukraine</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">46.16.37.26</td>
+                                                <td class="dash-pixels" title="https://www.instagram.com/">https://www.instagram.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-23 07:40:47</td>
+                                                <td class="dash-pixels" title="wC2pN5">Tư vấn qua WhatsApp</td>
+                                                <td class="dash-pixels">Nhật Bản</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Chrome</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">126.246.168.245</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-23 01:54:52</td>
+                                                <td class="dash-pixels" title="dD2fK6">Link custom domain</td>
+                                                <td class="dash-pixels">Mỹ</td>
+                                                <td class="dash-pixels">desktop</td>
+                                                <td class="dash-pixels">Edge</td>
+                                                <td class="dash-pixels">Windows</td>
+                                                <td class="dash-pixels">157.240.211.233</td>
+                                                <td class="dash-pixels" title="">(trực tiếp)</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-23 01:48:40</td>
+                                                <td class="dash-pixels" title="k6QpT2">Email khuyến mãi cuối tuần</td>
+                                                <td class="dash-pixels">Mỹ</td>
+                                                <td class="dash-pixels">tablet</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">157.240.249.45</td>
+                                                <td class="dash-pixels" title="https://m.youtube.com/">https://m.youtube.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-22 21:56:45</td>
+                                                <td class="dash-pixels" title="tT9zK4">TikTok Sale 9.9</td>
+                                                <td class="dash-pixels">Mỹ</td>
+                                                <td class="dash-pixels">tablet</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">157.240.13.250</td>
+                                                <td class="dash-pixels" title="https://www.google.com/">https://www.google.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-22 20:10:20</td>
+                                                <td class="dash-pixels" title="mX7vB9">Báo giá bí mật (có mật khẩu)</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Safari</td>
+                                                <td class="dash-pixels">iOS</td>
+                                                <td class="dash-pixels">113.171.21.90</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                    <tr>
+                                                <td class="dash-date">2026-08-22 18:00:00</td>
+                                                <td class="dash-pixels" title="tT9zK4">TikTok Sale 9.9</td>
+                                                <td class="dash-pixels">Việt Nam</td>
+                                                <td class="dash-pixels">mobile</td>
+                                                <td class="dash-pixels">Samsung</td>
+                                                <td class="dash-pixels">Android</td>
+                                                <td class="dash-pixels">113.179.10.223</td>
+                                                <td class="dash-pixels" title="https://www.facebook.com/">https://www.facebook.com/</td>
+                                            </tr>
+                                                                                                            </tbody>
+                            </table>
+                        </div>
+                                                    <div class="report-pager">
+                                                                <span class="report-pager-info">Trang 1 / 3</span>
+                                                                    <a class="btn btn-ghost btn-sm" href="#">Sau &#8594;</a>
+                                                            </div>
+                                            </section>
+                
+                                    <section class="dash-panel">
+                        <div class="dash-panel-head">
+                            <h2>Nhân khẩu học (Meta)</h2>
+                            <span class="lform-hint">Cập nhật: 2026-08-27 05:32:32</span>
+                        </div>
+                        <div class="report-demo-grid">
+                            <div>
+                                <div class="report-canvas"><canvas id="chart-demo-age" height="200"></canvas></div>
+                            </div>
+                            <div>
+                                <div class="report-canvas"><canvas id="chart-demo-gender" height="200"></canvas></div>
+                            </div>
+                        </div>
+                    </section>
+                
+                <script id="report-data" type="application/json">{"summary":{"total_clicks":148,"total_days":14,"total_links":8,"avg_per_day":10.6},"byDay":[{"label":"2026-08-14","count":5},{"label":"2026-08-15","count":7},{"label":"2026-08-16","count":13},{"label":"2026-08-17","count":13},{"label":"2026-08-18","count":13},{"label":"2026-08-19","count":10},{"label":"2026-08-20","count":14},{"label":"2026-08-21","count":12},{"label":"2026-08-22","count":14},{"label":"2026-08-23","count":7},{"label":"2026-08-24","count":10},{"label":"2026-08-25","count":19},{"label":"2026-08-26","count":8},{"label":"2026-08-27","count":3}],"byDevice":[{"label":"desktop","count":71},{"label":"mobile","count":59},{"label":"tablet","count":18}],"byBrowser":[{"label":"Chrome","count":65},{"label":"Safari","count":33},{"label":"Samsung","count":20},{"label":"Edge","count":16},{"label":"Firefox","count":14}],"byOs":[{"label":"Windows","count":48},{"label":"Android","count":44},{"label":"iOS","count":33},{"label":"macOS","count":23}],"byCountry":[{"label":"Việt Nam","count":50},{"label":"Trung Quốc","count":19},{"label":"Mỹ","count":15},{"label":"Hàn Quốc","count":14},{"label":"Thái Lan","count":11},{"label":"Ukraine","count":9},{"label":"Nhật Bản","count":9},{"label":"Khác","count":8},{"label":"Indonesia","count":8},{"label":"Singapore","count":5}],"byReferrer":[{"label":"https:\/\/www.facebook.com\/","count":44},{"label":"(trực tiếp)","count":33},{"label":"https:\/\/www.google.com\/","count":29},{"label":"https:\/\/www.instagram.com\/","count":18},{"label":"https:\/\/m.youtube.com\/","count":15},{"label":"https:\/\/www.tiktok.com\/","count":9}],"topLinks":[{"link_id":1,"slug":"fB8xk2","title":"Bán hàng FB — Chiến dịch tháng 8","count":19},{"link_id":2,"slug":"tT9zK4","title":"TikTok Sale 9.9","count":19},{"link_id":3,"slug":"gA3mN1","title":"Google Ads — Keyword nóng","count":19},{"link_id":4,"slug":"wC2pN5","title":"Tư vấn qua WhatsApp","count":19},{"link_id":5,"slug":"zR4hJd","title":"Đăng ký nhận quà 8.8","count":18},{"link_id":6,"slug":"k6QpT2","title":"Email khuyến mãi cuối tuần","count":18},{"link_id":7,"slug":"mX7vB9","title":"Báo giá bí mật (có mật khẩu)","count":18},{"link_id":8,"slug":"dD2fK6","title":"Link custom domain","count":18}],"demographics":{"age":[{"label":"18-24","count":342},{"label":"25-34","count":528},{"label":"35-44","count":291},{"label":"45-54","count":124},{"label":"55+","count":43}],"gender":[{"label":"female","count":648},{"label":"male","count":319},{"label":"unknown","count":51}]}}</script>
+
+            
+        </div>
+    </main>
+</div>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/vendor/chart.umd.min.js" defer></script>
+<script src="assets/js/report.js" defer></script>
+<script src="assets/js/vendor/qrcode.js" defer></script>
+<script src="assets/js/qr.js" defer></script>
+</body>
+</html>

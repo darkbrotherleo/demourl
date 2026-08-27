@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Bảng điều khiển — UrlShortM</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="dash-body">
+<div class="dash">
+
+    <header class="dash-bar">
+        <div class="dash-bar-left">
+            <button id="menu-btn" class="dash-menu-btn" aria-label="Mở menu" aria-expanded="false" aria-controls="dash-menu">
+                <span class="dash-menu-icon" aria-hidden="true"></span>
+            </button>
+            <a class="dash-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span> UrlShortM
+            </a>
+        </div>
+        <div class="dash-bar-right">
+            <span class="dash-bar-user" title="Nguyễn Văn Demo">N</span>
+            <form class="dash-logout" method="post" action="#">
+                <input type="hidden" name="csrf_token" value="df24dbe0a63e8932aa3209bf39dc00cfeef9ac5b1c43b76a2fa8ffc6cbc106c4">                <button type="submit">Thoát</button>
+            </form>
+        </div>
+    </header>
+
+    <div class="dash-overlay" id="dash-overlay" hidden></div>
+
+    <aside class="dash-menu" id="dash-menu" aria-label="Menu bảng điều khiển">
+        <div class="dash-menu-head">
+            <a class="dash-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span> UrlShortM
+            </a>
+            <button id="menu-close" class="dash-menu-close" aria-label="Đóng menu">&#10005;</button>
+        </div>
+
+        <div class="dash-user">
+            <span class="dash-user-avatar" aria-hidden="true">N</span>
+            <div class="dash-user-meta">
+                <strong>Nguyễn Văn Demo</strong>
+                <small>preview@vidu.vn</small>
+            </div>
+        </div>
+
+        <nav class="dash-nav" aria-label="Menu bảng điều khiển">
+            <a class="dash-nav-item" href="dashboard-tong-quan.html"><span class="dash-nav-num">01</span>Tổng quan</a>
+            <div class="dash-nav-group">
+                <span class="dash-nav-group-label"><span class="dash-nav-num">02</span>Quản lý link</span>
+                <a class="dash-nav-sub" href="dashboard-links.html"><span class="dash-nav-bullet" aria-hidden="true"></span>All Link<span class="dash-badge">8</span></a>                <a class="dash-nav-sub" href="dashboard-folder.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Folder<span class="dash-badge">4</span></a>            </div>
+
+            <a class="dash-nav-item" href="dashboard-baocao.html"><span class="dash-nav-num">03</span>Báo cáo</a>
+            <a class="dash-nav-item" href="dashboard-tai-khoan.html"><span class="dash-nav-num">04</span>Tài khoản</a>
+            <div class="dash-nav-group">
+                <span class="dash-nav-group-label"><span class="dash-nav-num">05</span>Cài đặt</span>
+                <a class="dash-nav-sub" href="dashboard-cai-dat.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Cài đặt tài khoản</a>                <a class="dash-nav-sub" href="dashboard-pixels.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Thiết lập Pixels</a>                <a class="dash-nav-sub" href="dashboard-domains.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Custom domain</a>                <a class="dash-nav-sub" href="dashboard-utms.html"><span class="dash-nav-bullet" aria-hidden="true"></span>UTMs tracking</a>                <a class="dash-nav-sub is-active" href="dashboard-demographics.html" aria-current="page"><span class="dash-nav-bullet" aria-hidden="true"></span>Nhân khẩu học (Meta)</a>            </div>
+        </nav>
+
+        <div class="dash-side-foot">
+            <a class="dash-side-link" href="index.html">&#8592; Về trang chủ</a>
+            <form class="dash-logout" method="post" action="#">
+                <input type="hidden" name="csrf_token" value="df24dbe0a63e8932aa3209bf39dc00cfeef9ac5b1c43b76a2fa8ffc6cbc106c4">                <button type="submit">Thoát</button>
+            </form>
+        </div>
+    </aside>
+
+    <main class="dash-main">
+        <header class="dash-top">
+            <div>
+                <p class="dash-crumb">// Nhân khẩu học (Meta)</p>
+                <h1 class="dash-title">Nhân khẩu học (Meta)</h1>
+            </div>
+            <div class="dash-tape" aria-hidden="true">
+                <span>8 link</span>
+                <span>///</span>
+                <span>148 lượt mở</span>
+                <span>///</span>
+                <span class="dash-tape-live"><span class="pulse-dot" aria-hidden="true"></span> đang chạy</span>
+            </div>
+        </header>
+
+        
+        
+        <div class="dash-content">
+
+            
+                <section class="dash-panel">
+                    <div class="dash-panel-head"><h2>Kết nối Meta (nhân khẩu học)</h2></div>
+                    <form method="post" action="#" class="dash-settings">
+                        <input type="hidden" name="csrf_token" value="df24dbe0a63e8932aa3209bf39dc00cfeef9ac5b1c43b76a2fa8ffc6cbc106c4">                        <div class="dash-settings-row">
+                            <label for="meta-ad">Ad Account ID</label>
+                            <input id="meta-ad" name="meta_ad_account" type="text" value="act_1234567890" placeholder="act_1234567890">
+                        </div>
+                        <div class="dash-settings-row">
+                            <label for="meta-token">Access Token</label>
+                            <input id="meta-token" name="meta_token" type="password" placeholder="••••9876" autocomplete="off">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Lưu cấu hình</button>
+                    </form>
+                    <p class="lform-hint" style="padding: 0.6rem 1.2rem;">
+                        Token chỉ lưu cho tài khoản của bạn; không hiển thị đầy đủ. Lấy dữ liệu sau khi lưu.
+                    </p>
+                </section>
+
+                <section class="dash-panel">
+                    <div class="dash-panel-head">
+                        <h2>Lấy dữ liệu nhân khẩu học</h2>
+                        <form method="post" action="#" class="dash-inline-form">
+                            <input type="hidden" name="csrf_token" value="df24dbe0a63e8932aa3209bf39dc00cfeef9ac5b1c43b76a2fa8ffc6cbc106c4">                            <button type="submit" class="btn btn-primary btn-sm">Lấy dữ liệu (90 ngày)</button>
+                        </form>
+                    </div>
+                    <div class="dash-table-wrap">
+                        <table class="dash-table">
+                            <thead><tr><th>Độ tuổi</th><th class="num">Lượt hiển thị</th><th>Giới tính</th><th class="num">Lượt hiển thị</th></tr></thead>
+                            <tbody>
+                                                                                                            <tr>
+                                            <td class="dash-pixels">18-24</td>
+                                            <td class="dash-clicks num">342</td>
+                                            <td class="dash-pixels">female</td>
+                                            <td class="dash-clicks num">648</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td class="dash-pixels">25-34</td>
+                                            <td class="dash-clicks num">528</td>
+                                            <td class="dash-pixels">male</td>
+                                            <td class="dash-clicks num">319</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td class="dash-pixels">35-44</td>
+                                            <td class="dash-clicks num">291</td>
+                                            <td class="dash-pixels">unknown</td>
+                                            <td class="dash-clicks num">51</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td class="dash-pixels">45-54</td>
+                                            <td class="dash-clicks num">124</td>
+                                            <td class="dash-pixels">—</td>
+                                            <td class="dash-clicks num">—</td>
+                                        </tr>
+                                                                            <tr>
+                                            <td class="dash-pixels">55+</td>
+                                            <td class="dash-clicks num">43</td>
+                                            <td class="dash-pixels">—</td>
+                                            <td class="dash-clicks num">—</td>
+                                        </tr>
+                                                                                                </tbody>
+                        </table>
+                    </div>
+                                            <div class="dash-panel-head">
+                            <span class="lform-hint">Cập nhật lần cuối: 2026-08-27 05:32:32</span>
+                            <form method="post" action="#" class="dash-inline-form">
+                                <input type="hidden" name="csrf_token" value="df24dbe0a63e8932aa3209bf39dc00cfeef9ac5b1c43b76a2fa8ffc6cbc106c4">                                <button type="submit" class="btn btn-ghost btn-sm dash-del" onclick="return confirm('Xoá cấu hình và dữ liệu nhân khẩu học?')">Xoá dữ liệu</button>
+                            </form>
+                        </div>
+                                    </section>
+
+                <aside class="dash-note">
+                    Nhân khẩu học lấy từ Meta (phân bổ độ tuổi/giới tính của đối tượng quảng cáo trong 90 ngày) — chỉ khi bạn cấu hình
+                    Ad Account có quyền và token hợp lệ. Dữ liệu tổng hợp, không chứa thông tin cá nhân. Cần tuân thủ chính sách Meta và quy định về dữ liệu.
+                </aside>
+
+            
+        </div>
+    </main>
+</div>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/vendor/qrcode.js" defer></script>
+<script src="assets/js/qr.js" defer></script>
+</body>
+</html>

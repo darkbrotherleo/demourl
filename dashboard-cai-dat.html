@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Bảng điều khiển — UrlShortM</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body class="dash-body">
+<div class="dash">
+
+    <header class="dash-bar">
+        <div class="dash-bar-left">
+            <button id="menu-btn" class="dash-menu-btn" aria-label="Mở menu" aria-expanded="false" aria-controls="dash-menu">
+                <span class="dash-menu-icon" aria-hidden="true"></span>
+            </button>
+            <a class="dash-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span> UrlShortM
+            </a>
+        </div>
+        <div class="dash-bar-right">
+            <span class="dash-bar-user" title="Nguyễn Văn Demo">N</span>
+            <form class="dash-logout" method="post" action="#">
+                <input type="hidden" name="csrf_token" value="02baa53ea04625e725353f63a5274e112c2dc7417fe2da169ee0e1228cc2f5bf">                <button type="submit">Thoát</button>
+            </form>
+        </div>
+    </header>
+
+    <div class="dash-overlay" id="dash-overlay" hidden></div>
+
+    <aside class="dash-menu" id="dash-menu" aria-label="Menu bảng điều khiển">
+        <div class="dash-menu-head">
+            <a class="dash-brand" href="index.html">
+                <span class="brand-mark" aria-hidden="true"></span> UrlShortM
+            </a>
+            <button id="menu-close" class="dash-menu-close" aria-label="Đóng menu">&#10005;</button>
+        </div>
+
+        <div class="dash-user">
+            <span class="dash-user-avatar" aria-hidden="true">N</span>
+            <div class="dash-user-meta">
+                <strong>Nguyễn Văn Demo</strong>
+                <small>preview@vidu.vn</small>
+            </div>
+        </div>
+
+        <nav class="dash-nav" aria-label="Menu bảng điều khiển">
+            <a class="dash-nav-item" href="dashboard-tong-quan.html"><span class="dash-nav-num">01</span>Tổng quan</a>
+            <div class="dash-nav-group">
+                <span class="dash-nav-group-label"><span class="dash-nav-num">02</span>Quản lý link</span>
+                <a class="dash-nav-sub" href="dashboard-links.html"><span class="dash-nav-bullet" aria-hidden="true"></span>All Link<span class="dash-badge">8</span></a>                <a class="dash-nav-sub" href="dashboard-folder.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Folder<span class="dash-badge">4</span></a>            </div>
+
+            <a class="dash-nav-item" href="dashboard-baocao.html"><span class="dash-nav-num">03</span>Báo cáo</a>
+            <a class="dash-nav-item" href="dashboard-tai-khoan.html"><span class="dash-nav-num">04</span>Tài khoản</a>
+            <div class="dash-nav-group">
+                <span class="dash-nav-group-label"><span class="dash-nav-num">05</span>Cài đặt</span>
+                <a class="dash-nav-sub is-active" href="dashboard-cai-dat.html" aria-current="page"><span class="dash-nav-bullet" aria-hidden="true"></span>Cài đặt tài khoản</a>                <a class="dash-nav-sub" href="dashboard-pixels.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Thiết lập Pixels</a>                <a class="dash-nav-sub" href="dashboard-domains.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Custom domain</a>                <a class="dash-nav-sub" href="dashboard-utms.html"><span class="dash-nav-bullet" aria-hidden="true"></span>UTMs tracking</a>                <a class="dash-nav-sub" href="dashboard-demographics.html"><span class="dash-nav-bullet" aria-hidden="true"></span>Nhân khẩu học (Meta)</a>            </div>
+        </nav>
+
+        <div class="dash-side-foot">
+            <a class="dash-side-link" href="index.html">&#8592; Về trang chủ</a>
+            <form class="dash-logout" method="post" action="#">
+                <input type="hidden" name="csrf_token" value="02baa53ea04625e725353f63a5274e112c2dc7417fe2da169ee0e1228cc2f5bf">                <button type="submit">Thoát</button>
+            </form>
+        </div>
+    </aside>
+
+    <main class="dash-main">
+        <header class="dash-top">
+            <div>
+                <p class="dash-crumb">// Cài đặt tài khoản</p>
+                <h1 class="dash-title">Cài đặt tài khoản</h1>
+            </div>
+            <div class="dash-tape" aria-hidden="true">
+                <span>8 link</span>
+                <span>///</span>
+                <span>148 lượt mở</span>
+                <span>///</span>
+                <span class="dash-tape-live"><span class="pulse-dot" aria-hidden="true"></span> đang chạy</span>
+            </div>
+        </header>
+
+        
+        
+        <div class="dash-content">
+
+            
+                <section class="dash-panel">
+                    <div class="dash-panel-head"><h2>Cài đặt tài khoản</h2></div>
+                    <form method="post" action="#" class="dash-settings">
+                        <input type="hidden" name="csrf_token" value="02baa53ea04625e725353f63a5274e112c2dc7417fe2da169ee0e1228cc2f5bf">                        <div class="dash-settings-row">
+                            <label for="display_name">Tên hiển thị</label>
+                            <input id="display_name" name="display_name" type="text" maxlength="100" value="Nguyễn Văn Demo">
+                        </div>
+                        <div class="dash-settings-row dash-settings-muted">
+                            <span>Email</span>
+                            <span>preview@vidu.vn</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
+                    </form>
+                </section>
+
+                <aside class="dash-note">
+                    Đổi mật khẩu, thông báo và quản lý gói sẽ có trong bản cập nhật tới.
+                </aside>
+
+            
+        </div>
+    </main>
+</div>
+<script src="assets/js/app.js" defer></script>
+<script src="assets/js/vendor/qrcode.js" defer></script>
+<script src="assets/js/qr.js" defer></script>
+</body>
+</html>
